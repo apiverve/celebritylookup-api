@@ -1,0 +1,16 @@
+name: apiverve_celebritylookup
+description: "Celebrity Lookup returns facts about famous people born in 1900 or later from their name: birth date and current age, birthplace, nationality, occupations and, for people who have died, the date and their age at death. Paid plans add height, net worth where one is on record, notable works, awards, education and the official website. Actors, musicians, athletes, business leaders, politicians and creators are covered."
+version: 1.2.8
+homepage: https://apiverve.com/marketplace/celebritylookup?utm_source=dart&utm_medium=referral&utm_content=homepage
+repository: https://github.com/apiverve/celebritylookup-api/tree/main/dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
